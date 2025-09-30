@@ -1,0 +1,62 @@
+{
+  "term": "Fall",
+  "year": "2019",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Health and Medicine",
+      "Public Health"
+    ],
+    [
+      "Society",
+      "The Developing World"
+    ],
+    [
+      "Engineering",
+      "Environmental Engineering",
+      "Aquatic Sciences and Water Quality Control"
+    ],
+    [
+      "Science",
+      "Earth Science",
+      "Sustainability"
+    ]
+  ],
+  "legacy_uid": "3f593a0a-b0b6-cebd-8b01-d8c56c9fea8e",
+  "instructors": {
+    "content": [
+      "3e8545c0-a6a1-15ed-f0d1-197f0ed25dbf",
+      "c4df01fb-2d88-fe7a-e321-70e7da8d58c8"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "f402674e-b612-e32d-f8ec-9f7a8d3465b2",
+    "website": "ec-715-d-lab-water-sanitation-and-hygiene-fall-2019"
+  },
+  "course_title": "D-Lab: Water, Sanitation, and Hygiene",
+  "hide_download": true,
+  "course_description": "This course focuses on disseminating Water, Sanitation and Hygiene (WASH) or water/environment innovations in developing countries and underserved communities worldwide. It emphasizes core WASH and water/environment principles, culture-specific solutions, tools for start-ups, appropriate and sustainable technologies, behavior change, social marketing, building partnerships, and the theory and practice of innovation diffusion.\n",
+  "department_numbers": [
+    "EC",
+    "11"
+  ],
+  "extra_course_numbers": "11.474",
+  "primary_course_number": "EC.715",
+  "course_image_thumbnail": {
+    "content": "aef42521-96a2-4e76-6ddc-8de1fd541e18",
+    "website": "ec-715-d-lab-water-sanitation-and-hygiene-fall-2019"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Written Assignments",
+    "Lecture Notes",
+    "Projects"
+  ],
+  "site_uid": "8f2db815-c983-43f3-9c80-630656af8216",
+  "site_short_id": "ec.715-fall-2019",
+  "site_url_path": "courses/ec-715-d-lab-water-sanitation-and-hygiene-fall-2019",
+  "title": "Course Metadata"
+}
